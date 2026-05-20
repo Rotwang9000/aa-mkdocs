@@ -83,6 +83,20 @@ Pimlico is among the most battle-tested paymaster providers in ERC-4337 today.
 
 ---
 
+## 🔧 Seneschal
+
+[Seneschal](https://docs.seneschal.space/paymaster.html) is an open-source ERC-4337 v0.7 paymaster live on Base mainnet:
+
+- **Multi-stablecoin ERC-20 mode** — pay gas in USDC, EURC, USDT, DAI, or cbBTC
+- **Chainlink-priced** ETH↔token quotes with per-token markup (7–10%) and per-feed staleness windows
+- **No SDK lock-in** — `paymasterAndData` is a 52-byte suffix you can build with any 4337 client (viem, ethers, permissionless.js)
+- **`validUntil` baked in** so bundlers won't pack stale Chainlink-priced userOps into far-future blocks
+- [MIT-licensed contract](https://github.com/Rotwang9000/seneschal-paymaster) (~350 LOC), verified on BaseScan + Sourcify (`exact_match`)
+
+Live at `0xb6E8d189285003cF0000388b01BA0C3433ee9f14` on Base. Smoke-tested via Pimlico's Base bundler.
+
+---
+
 ## 🔬 Visa Paymaster Experiment
 
 [Visa](https://usa.visa.com/solutions/crypto/paying-blockchain-gas-fees-with-card.html) conducted an experiment to sponsor gas payments using a Visa card:
